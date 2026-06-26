@@ -1,0 +1,1 @@
+I used AI to help understand the assignment requirements and organize the Java and JUnit test files. I reviewed and verified the generated code to ensure it met the project requirements for appointment creation, validation, storage, deletion, and unit testing.
